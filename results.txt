@@ -1,0 +1,17 @@
+checkpoint 10 9
+checkpoint 100 68
+checkpoint 1000 608
+checkpoint 10000 5688
+checkpoint 100000 54262
+checkpoint 1000000 523847
+checkpoint 10000000 5088270
+checkpoint 100000000 49640234
+X 100000000
+total 49640234
+largest 99999997
+largest_composite_exceptional 99999997
+omega 0 1
+omega 1 5762859
+omega 2 22233757
+omega 3 19996864
+omega 4 1646753
